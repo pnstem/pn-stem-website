@@ -1,4 +1,3 @@
-
 /* ================= GLOBAL ================= */
 :root {
   --primary: #0b3c5d;
@@ -1160,3 +1159,7 @@ section[id],footer[id]{scroll-margin-top:100px}
 .flow-mini{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .flow-mini li{display:flex;align-items:center;gap:14px;background:#f7f5ff;border:1px solid #ece5fb;border-left:4px solid var(--c);border-radius:12px;padding:12px 16px;font-weight:700;color:#123e5c}
 .flow-mini li b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+
+.pn-course-photo{margin:-28px -28px 20px;height:200px;border-radius:16px 16px 0 0;overflow:hidden;background:linear-gradient(120deg,#183e60,#55328e 68%,#a43c91)}
+.pn-course-photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:600px){.pn-course-photo{margin:-23px -23px 18px;height:180px}}
