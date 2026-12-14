@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <title>P&N STEM School | KG to Grade 8</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -21,9 +21,12 @@
     </div>
 
     <!-- Menu -->
-    <nav class="menu">
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <nav class="menu" id="menu">
       <a href="#" class="active">Home</a>
+      <a href="#about">About</a>
       <a href="#objectives">Objectives</a>
+      <div class="dropdown"><a href="#courses">Courses ▾</a><div class="dropdown-menu"><a href="courses/python.html">Python Programming</a><a href="courses/robotics.html">Robotics &amp; Embedded Systems</a><a href="courses/artificial-intelligence.html">Artificial Intelligence</a><a href="courses/machine-learning.html">Machine Learning &amp; Data Science</a><a href="courses/web-development.html">Web &amp; Application Development</a><a href="courses/cybersecurity.html">Cybersecurity &amp; Digital Safety</a></div></div>
       <a href="#platforms">Platforms</a>
       <a href="#contact">Contact</a>
       <a href="#contact" class="nav-btn">Admissions</a>
@@ -31,6 +34,8 @@
 
   </div>
 </header>
+
+
 
 
 
@@ -59,6 +64,7 @@
       Nursery to Grade 8
     </p>
     <a href="#contact" class="btn-primary">Enrol Your Child Now</a>
+    <a href="#courses" class="btn-secondary">Explore Courses</a>
   </div>
 
 </section>
@@ -124,6 +130,270 @@
 
   </div>
 </section>
+
+
+<!-- ================= COURSES & PROGRAMS SECTION ================= -->
+
+<section class="pn-courses" id="courses">
+
+    <div class="pn-section-heading">
+        <span class="pn-eyebrow">LEARN • CREATE • INNOVATE</span>
+        <h2>Our Courses & Programs</h2>
+        <p>
+            Empowering students from Grade 8 to Grade 12 with future-ready
+            technology skills through practical STEM education.
+        </p>
+    </div>
+
+    <div class="pn-course-grid">
+
+        <article class="pn-course-card">
+            <div class="pn-course-icon">🐍</div>
+            <span class="pn-course-level">Grade 8–12</span>
+            <h3>Python Programming</h3>
+            <p>
+                Develop programming skills, logical thinking and
+                computational problem-solving abilities.
+            </p>
+            <ul>
+                <li>Programming fundamentals</li>
+                <li>Variables, loops and functions</li>
+                <li>Data structures</li>
+                <li>Problem-solving challenges</li>
+                <li>Python mini projects</li>
+            </ul>
+            <div class="pn-course-footer"><span>Practical Coding Projects</span><a class="pn-course-link" href="courses/python.html" aria-label="Python Programming syllabus">View syllabus →</a></div>
+        </article>
+
+        <article class="pn-course-card">
+            <div class="pn-course-icon">🤖</div>
+            <span class="pn-course-level">Grade 8–12</span>
+            <h3>Robotics & Embedded Systems</h3>
+            <p>
+                Explore electronics, robotics and intelligent
+                machines through hands-on experiments.
+            </p>
+            <ul>
+                <li>Electronics fundamentals</li>
+                <li>Sensors and actuators</li>
+                <li>Arduino and ESP32</li>
+                <li>Robotics and automation</li>
+                <li>Smart device development</li>
+            </ul>
+            <div class="pn-course-footer"><span>Hands-on Robotics Projects</span><a class="pn-course-link" href="courses/robotics.html" aria-label="Robotics &amp; Embedded Systems syllabus">View syllabus →</a></div>
+        </article>
+
+        <article class="pn-course-card">
+            <div class="pn-course-icon">🧠</div>
+            <span class="pn-course-level">Grade 9–12</span>
+            <h3>Artificial Intelligence</h3>
+            <p>
+                Introduce students to intelligent systems and
+                emerging AI technologies.
+            </p>
+            <ul>
+                <li>Introduction to AI</li>
+                <li>Real-world AI applications</li>
+                <li>Generative AI</li>
+                <li>Prompt engineering</li>
+                <li>AI tools and responsible AI</li>
+            </ul>
+            <div class="pn-course-footer"><span>AI Innovation Projects</span><a class="pn-course-link" href="courses/artificial-intelligence.html" aria-label="Artificial Intelligence syllabus">View syllabus →</a></div>
+        </article>
+
+        <article class="pn-course-card">
+            <div class="pn-course-icon">📊</div>
+            <span class="pn-course-level">Grade 10–12</span>
+            <h3>Machine Learning & Data Science</h3>
+            <p>
+                Understand how computers learn from data
+                and make intelligent predictions.
+            </p>
+            <ul>
+                <li>Data collection and analysis</li>
+                <li>NumPy and Pandas</li>
+                <li>Statistics fundamentals</li>
+                <li>Machine learning algorithms</li>
+                <li>Model training and evaluation</li>
+            </ul>
+            <div class="pn-course-footer"><span>Data Science Projects</span><a class="pn-course-link" href="courses/machine-learning.html" aria-label="Machine Learning &amp; Data Science syllabus">View syllabus →</a></div>
+        </article>
+
+        <article class="pn-course-card">
+            <div class="pn-course-icon">💻</div>
+            <span class="pn-course-level">Grade 8–12</span>
+            <h3>Web & Application Development</h3>
+            <p>
+                Teach students to design, develop and
+                publish their own digital applications.
+            </p>
+            <ul>
+                <li>HTML and CSS</li>
+                <li>JavaScript programming</li>
+                <li>Responsive web design</li>
+                <li>Python backend introduction</li>
+                <li>Website development</li>
+            </ul>
+            <div class="pn-course-footer"><span>Website Development Projects</span><a class="pn-course-link" href="courses/web-development.html" aria-label="Web &amp; Application Development syllabus">View syllabus →</a></div>
+        </article>
+
+        <article class="pn-course-card">
+            <div class="pn-course-icon">🔐</div>
+            <span class="pn-course-level">Grade 8–12</span>
+            <h3>Cybersecurity & Digital Safety</h3>
+            <p>
+                Develop awareness of online security,
+                networking and responsible technology use.
+            </p>
+            <ul>
+                <li>Computer and network fundamentals</li>
+                <li>Cybersecurity awareness</li>
+                <li>Password and data protection</li>
+                <li>Internet security</li>
+                <li>Ethical hacking fundamentals in labs</li>
+            </ul>
+            <div class="pn-course-footer"><span>Cybersecurity Lab Activities</span><a class="pn-course-link" href="courses/cybersecurity.html" aria-label="Cybersecurity &amp; Digital Safety syllabus">View syllabus →</a></div>
+        </article>
+
+    </div>
+
+    <!-- LEARNING PATHWAY -->
+
+    <div class="pn-pathway">
+
+        <div class="pn-section-heading">
+            <span class="pn-eyebrow">A STEP-BY-STEP JOURNEY</span>
+            <h2>Grade-wise Learning Pathway</h2>
+            <p>
+                A progressive learning journey designed to develop
+                technology skills from foundation to innovation.
+            </p>
+        </div>
+
+        <div class="pn-grade-grid">
+
+            <article class="pn-grade-card">
+                <span class="pn-grade-number">08</span>
+                <h3>Grade 8</h3>
+                <h4>Explore & Discover</h4>
+                <ul>
+                    <li>Computational thinking</li>
+                    <li>Basic Python</li>
+                    <li>Robotics fundamentals</li>
+                    <li>Electronics experiments</li>
+                    <li>Digital literacy</li>
+                </ul>
+                <p><strong>Project:</strong> Sensor-based smart device</p>
+            </article>
+
+            <article class="pn-grade-card">
+                <span class="pn-grade-number">09</span>
+                <h3>Grade 9</h3>
+                <h4>Learn & Create</h4>
+                <ul>
+                    <li>Python programming</li>
+                    <li>HTML and CSS</li>
+                    <li>Arduino and robotics</li>
+                    <li>Introduction to AI</li>
+                    <li>Basic automation</li>
+                </ul>
+                <p><strong>Project:</strong> Personal website or automation system</p>
+            </article>
+
+            <article class="pn-grade-card">
+                <span class="pn-grade-number">10</span>
+                <h3>Grade 10</h3>
+                <h4>Build & Innovate</h4>
+                <ul>
+                    <li>Advanced Python</li>
+                    <li>JavaScript</li>
+                    <li>AI fundamentals</li>
+                    <li>Data science basics</li>
+                    <li>Cybersecurity</li>
+                </ul>
+                <p><strong>Project:</strong> AI or interactive web application</p>
+            </article>
+
+            <article class="pn-grade-card">
+                <span class="pn-grade-number">11</span>
+                <h3>Grade 11</h3>
+                <h4>Specialize & Develop</h4>
+                <ul>
+                    <li>Python for AI</li>
+                    <li>NumPy and Pandas</li>
+                    <li>Machine learning</li>
+                    <li>Generative AI</li>
+                    <li>IoT and automation</li>
+                </ul>
+                <p><strong>Project:</strong> ML model or smart IoT system</p>
+            </article>
+
+            <article class="pn-grade-card">
+                <span class="pn-grade-number">12</span>
+                <h3>Grade 12</h3>
+                <h4>Engineer & Innovate</h4>
+                <ul>
+                    <li>AI application development</li>
+                    <li>Deep learning introduction</li>
+                    <li>ML model evaluation</li>
+                    <li>AI-powered applications</li>
+                    <li>Capstone development</li>
+                </ul>
+                <p><strong>Project:</strong> Complete technology capstone</p>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- AI ENGINEER PATHWAYS TEASER -->
+    <div class="pn-ai-teaser">
+        <img src="images/ai-engineer-pathways.png" alt="AI Engineer Pathways: Generative AI, SLM/LLM models, AI in SDLC, Agentic AI and LLMOps">
+        <div>
+            <span class="pn-eyebrow">WHERE AI LEARNING CAN LEAD</span>
+            <h2>AI Engineer Pathways</h2>
+            <p>From Generative AI and language models to agentic systems and LLMOps, see the five directions students can grow into after our AI foundations.</p>
+            <a href="courses/artificial-intelligence.html#ai-pathways" class="pn-course-button">Explore the Pathways</a>
+        </div>
+    </div>
+
+    <!-- PROJECT-BASED LEARNING -->
+
+    <div class="pn-project-banner">
+        <div>
+            <span class="pn-eyebrow">LEARNING BY DOING</span>
+            <h2>Every Student Becomes a Creator</h2>
+            <p>
+                Our learning approach emphasizes practical activities,
+                real-world problem-solving and student innovation.
+                Students demonstrate their learning through projects,
+                presentations and practical assessments.
+            </p>
+        </div>
+
+        <div class="pn-project-features">
+            <div>✓ Hands-on practical sessions</div>
+            <div>✓ Individual and team projects</div>
+            <div>✓ Project demonstrations</div>
+            <div>✓ Skill-based assessments</div>
+            <div>✓ Project-based completion certificates</div>
+        </div>
+    </div>
+
+    <div class="pn-course-cta">
+        <h2>Bring Future-Ready STEM Education to Your School</h2>
+        <p>
+            Partner with P&N STEM to introduce innovative technology
+            learning opportunities for your students.
+        </p>
+        <a href="#contact" class="pn-course-button">
+            Partner With Us
+        </a>
+    </div>
+
+</section>
+
+<!-- ================= END COURSES SECTION ================= -->
+
 
 
 
@@ -292,7 +562,7 @@
 </section>
 
 <!-- ================= VISION & MISSION ================= -->
-<section class="vision-mission">
+<section class="vision-mission" id="about">
   <div class="vm-wrapper">
 
     <div class="vm-header">
@@ -374,6 +644,38 @@
 
 
 
+<!-- ================= CONTACT / ENQUIRY ================= -->
+<section class="contact-section" id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <span class="pn-eyebrow">PARTNER WITH US</span>
+      <h2>Enquire About School Partnership</h2>
+      <p>Tell us about your school and the course you are interested in. We will agree the sequence, session frequency and duration to fit your timetable.</p>
+      <p>📍 Bowrampet, Medchal–Malkajgiri, Telangana, India</p>
+      <p>📞 +91 8522870911</p>
+    </div>
+    <form class="contact-form" id="enquiryForm">
+      <label>Your name<input name="name" required></label>
+      <label>School / Institution<input name="school" required></label>
+      <label>Phone or email<input name="contact" required></label>
+      <label>Course of interest
+        <select name="course" id="courseSelect">
+          <option>General enquiry</option>
+          <option value="python">Python Programming</option>
+          <option value="robotics">Robotics &amp; Embedded Systems</option>
+          <option value="artificial-intelligence">Artificial Intelligence</option>
+          <option value="machine-learning">Machine Learning &amp; Data Science</option>
+          <option value="web-development">Web &amp; Application Development</option>
+          <option value="cybersecurity">Cybersecurity &amp; Digital Safety</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="3"></textarea></label>
+      <button type="submit">Send Enquiry</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+  </div>
+</section>
+
 <!-- ================= NEWSLETTER ================= -->
 <section class="newsletter">
   <div class="newsletter-content">
@@ -411,22 +713,24 @@
     <div class="footer-col">
       <h3>Quick Links</h3>
       <ul>
-        <li><a href="#">About Us</a></li>
-        <li><a href="#">Objectives</a></li>
-        <li><a href="#">Platforms</a></li>
-        <li><a href="#">Gallery</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#objectives">Objectives</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#platforms">Platforms</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
 
     <!-- Column 3 -->
     <div class="footer-col">
-      <h3>Our Campus</h3>
+      <h3>Our Courses</h3>
       <ul>
-        <li>Mission & Vision</li>
-        <li>Core Values</li>
-        <li>Facilities</li>
-        <li>Careers</li>
+        <li><a href="courses/python.html">Python Programming</a></li>
+        <li><a href="courses/robotics.html">Robotics &amp; Embedded Systems</a></li>
+        <li><a href="courses/artificial-intelligence.html">Artificial Intelligence</a></li>
+        <li><a href="courses/machine-learning.html">Machine Learning &amp; Data Science</a></li>
+        <li><a href="courses/web-development.html">Web &amp; Application Development</a></li>
+        <li><a href="courses/cybersecurity.html">Cybersecurity &amp; Digital Safety</a></li>
       </ul>
     </div>
 
@@ -471,5 +775,23 @@ function showSlides() {
 }
 </script>
 
+<button class="to-top" id="toTop" aria-label="Back to top" onclick="window.scrollTo({top:0})">↑</button>
+<script>
+// Enquiry form: opens the visitor's email app with the details filled in.
+// Change SCHOOL_EMAIL if the address should be different.
+const SCHOOL_EMAIL = "p&nstem@gmail.com";
+const q = new URLSearchParams(location.search).get("course");
+if (q) { const s = document.getElementById("courseSelect"); if ([...s.options].some(o => o.value === q)) s.value = q; }
+document.getElementById("enquiryForm").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  const f = new FormData(this);
+  const body = `Name: ${f.get("name")}\nSchool: ${f.get("school")}\nContact: ${f.get("contact")}\nCourse: ${this.course.selectedOptions[0].text}\n\n${f.get("message")}`;
+  location.href = "mailto:" + encodeURIComponent(SCHOOL_EMAIL) + "?subject=" + encodeURIComponent("School partnership enquiry") + "&body=" + encodeURIComponent(body);
+  document.getElementById("formMsg").textContent = "Opening your email app… if nothing opens, please call us.";
+});
+document.querySelectorAll("#menu a").forEach(a => a.addEventListener("click", () => document.getElementById("menu").classList.remove("open")));
+const t = document.getElementById("toTop");
+addEventListener("scroll", () => t.style.display = scrollY > 600 ? "block" : "none");
+</script>
 </body>
 </html>
