@@ -787,7 +787,7 @@ function showSlides() {
 // Enquiry form: opens the visitor's email app with the details filled in.
 // Change SCHOOL_EMAIL if the address should be different.
 const SCHOOL_EMAIL = "p&nstem@gmail.com";
-const WEB3FORMS_KEY = "";   // <-- paste your free Web3Forms access key between the quotes
+const WEB3FORMS_KEY = "d98c662d-7b8b-449a-8f41-4f15a50c7c73";   // <-- paste your free Web3Forms access key between the quotes
 const q = new URLSearchParams(location.search).get("course");
 if (q) { const s = document.getElementById("courseSelect"); if ([...s.options].some(o => o.value === q)) s.value = q; }
 document.getElementById("enquiryForm").addEventListener("submit", async function (ev) {
