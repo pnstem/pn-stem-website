@@ -148,7 +148,7 @@
     <div class="pn-course-grid">
 
         <article class="pn-course-card">
-            <div class="pn-course-icon">🐍</div>
+            <div class="pn-course-photo"><img src="images/courses/python.jpg" alt="Students writing Python code on laptops in class" loading="lazy" onerror="this.style.display='none'"></div>
             <span class="pn-course-level">Grade 8–12</span>
             <h3>Python Programming</h3>
             <p>
@@ -166,7 +166,7 @@
         </article>
 
         <article class="pn-course-card">
-            <div class="pn-course-icon">🤖</div>
+            <div class="pn-course-photo"><img src="images/courses/robotics.jpg" alt="Students building a robot circuit with Arduino" loading="lazy" onerror="this.style.display='none'"></div>
             <span class="pn-course-level">Grade 8–12</span>
             <h3>Robotics & Embedded Systems</h3>
             <p>
@@ -184,7 +184,7 @@
         </article>
 
         <article class="pn-course-card">
-            <div class="pn-course-icon">🧠</div>
+            <div class="pn-course-photo"><img src="images/courses/artificial-intelligence.jpg" alt="Students exploring AI tools together on a computer" loading="lazy" onerror="this.style.display='none'"></div>
             <span class="pn-course-level">Grade 9–12</span>
             <h3>Artificial Intelligence</h3>
             <p>
@@ -202,7 +202,7 @@
         </article>
 
         <article class="pn-course-card">
-            <div class="pn-course-icon">📊</div>
+            <div class="pn-course-photo"><img src="images/courses/machine-learning.jpg" alt="Students analysing data charts on a laptop" loading="lazy" onerror="this.style.display='none'"></div>
             <span class="pn-course-level">Grade 10–12</span>
             <h3>Machine Learning & Data Science</h3>
             <p>
@@ -220,7 +220,7 @@
         </article>
 
         <article class="pn-course-card">
-            <div class="pn-course-icon">💻</div>
+            <div class="pn-course-photo"><img src="images/courses/web-development.jpg" alt="Students designing a website on computers" loading="lazy" onerror="this.style.display='none'"></div>
             <span class="pn-course-level">Grade 8–12</span>
             <h3>Web & Application Development</h3>
             <p>
@@ -238,7 +238,7 @@
         </article>
 
         <article class="pn-course-card">
-            <div class="pn-course-icon">🔐</div>
+            <div class="pn-course-photo"><img src="images/courses/cybersecurity.jpg" alt="Students learning online safety in a computer lab" loading="lazy" onerror="this.style.display='none'"></div>
             <span class="pn-course-level">Grade 8–12</span>
             <h3>Cybersecurity & Digital Safety</h3>
             <p>
@@ -787,7 +787,7 @@ function showSlides() {
 // Enquiry form: opens the visitor's email app with the details filled in.
 // Change SCHOOL_EMAIL if the address should be different.
 const SCHOOL_EMAIL = "p&nstem@gmail.com";
-const WEB3FORMS_KEY = "d98c662d-7b8b-449a-8f41-4f15a50c7c73";   // <-- paste your free Web3Forms access key between the quotes
+const WEB3FORMS_KEY = "d98c662d-7b8b-449a-8f41-4f15a50c7c73";
 const q = new URLSearchParams(location.search).get("course");
 if (q) { const s = document.getElementById("courseSelect"); if ([...s.options].some(o => o.value === q)) s.value = q; }
 document.getElementById("enquiryForm").addEventListener("submit", async function (ev) {
