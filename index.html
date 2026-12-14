@@ -347,7 +347,13 @@
 
     <!-- AI ENGINEER PATHWAYS TEASER -->
     <div class="pn-ai-teaser">
-        <img src="images/ai-engineer-pathways.png" alt="AI Engineer Pathways: Generative AI, SLM/LLM models, AI in SDLC, Agentic AI and LLMOps">
+        <ol class="flow-mini">
+            <li style="--c:#7c3aed"><b>1</b>Generative AI</li>
+            <li style="--c:#a43c91"><b>2</b>Build SLM / LLM Models</li>
+            <li style="--c:#ec4899"><b>3</b>AI in SDLC</li>
+            <li style="--c:#55328e"><b>4</b>Agentic AI</li>
+            <li style="--c:#0b3c5d"><b>5</b>LLMOps</li>
+        </ol>
         <div>
             <span class="pn-eyebrow">WHERE AI LEARNING CAN LEAD</span>
             <h2>AI Engineer Pathways</h2>
@@ -670,6 +676,7 @@
         </select>
       </label>
       <label>Message<textarea name="message" rows="3"></textarea></label>
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
       <button type="submit">Send Enquiry</button>
       <p class="form-msg" id="formMsg"></p>
     </form>
@@ -780,14 +787,32 @@ function showSlides() {
 // Enquiry form: opens the visitor's email app with the details filled in.
 // Change SCHOOL_EMAIL if the address should be different.
 const SCHOOL_EMAIL = "p&nstem@gmail.com";
+const WEB3FORMS_KEY = "";   // <-- paste your free Web3Forms access key between the quotes
 const q = new URLSearchParams(location.search).get("course");
 if (q) { const s = document.getElementById("courseSelect"); if ([...s.options].some(o => o.value === q)) s.value = q; }
-document.getElementById("enquiryForm").addEventListener("submit", function (ev) {
+document.getElementById("enquiryForm").addEventListener("submit", async function (ev) {
   ev.preventDefault();
-  const f = new FormData(this);
-  const body = `Name: ${f.get("name")}\nSchool: ${f.get("school")}\nContact: ${f.get("contact")}\nCourse: ${this.course.selectedOptions[0].text}\n\n${f.get("message")}`;
-  location.href = "mailto:" + encodeURIComponent(SCHOOL_EMAIL) + "?subject=" + encodeURIComponent("School partnership enquiry") + "&body=" + encodeURIComponent(body);
-  document.getElementById("formMsg").textContent = "Opening your email app… if nothing opens, please call us.";
+  const msg = document.getElementById("formMsg"), btn = this.querySelector("button[type=submit]");
+  const data = Object.fromEntries(new FormData(this));
+  data.course = this.course.selectedOptions[0].text;
+  if (!WEB3FORMS_KEY) {            // no key yet: fall back to the visitor's email app
+    const body = `Name: ${data.name}\nSchool: ${data.school}\nContact: ${data.contact}\nCourse: ${data.course}\n\n${data.message}`;
+    location.href = "mailto:" + encodeURIComponent(SCHOOL_EMAIL) + "?subject=" + encodeURIComponent("School partnership enquiry") + "&body=" + encodeURIComponent(body);
+    return;
+  }
+  data.access_key = WEB3FORMS_KEY;
+  data.subject = "New enquiry: " + data.course + " (" + data.school + ")";
+  data.from_name = "P&N STEM Website";
+  if (data.contact.includes("@")) data.email = data.contact;   // lets you reply directly
+  btn.disabled = true; msg.textContent = "Sending…";
+  try {
+    const r = await fetch("https://api.web3forms.com/submit", {
+      method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) });
+    const j = await r.json();
+    if (j.success) { msg.textContent = "Thank you! We have received your enquiry and will contact you soon."; this.reset(); }
+    else throw new Error(j.message);
+  } catch (e) { msg.textContent = "Sorry, something went wrong. Please call +91 8522870911."; }
+  btn.disabled = false;
 });
 document.querySelectorAll("#menu a").forEach(a => a.addEventListener("click", () => document.getElementById("menu").classList.remove("open")));
 const t = document.getElementById("toTop");
