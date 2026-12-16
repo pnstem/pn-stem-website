@@ -1163,3 +1163,7 @@ section[id],footer[id]{scroll-margin-top:100px}
 .pn-course-photo{margin:-28px -28px 20px;height:200px;border-radius:16px 16px 0 0;overflow:hidden;background:linear-gradient(120deg,#183e60,#55328e 68%,#a43c91)}
 .pn-course-photo img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:600px){.pn-course-photo{margin:-23px -23px 18px;height:180px}}
+
+/* Junior track: top-align project text (cards have no lists) */
+#junior .pn-grade-card p { margin-top: 12px; }
+
